@@ -23,10 +23,15 @@ def help(message):
 def home():
     return "TCHK MINES BOT READY"
 
+
 def run_bot():
     bot.infinity_polling()
 
 if __name__ == "__main__":
     threading.Thread(target=run_bot, daemon=True).start()
-  print("TELEGRAM BOT STARTED")app.run(host="0.0.0.0",
-            port=int(os.environ.get("PORT", 10000)))
+    print("TELEGRAM BOT STARTED")
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 10000))
+    )
+
